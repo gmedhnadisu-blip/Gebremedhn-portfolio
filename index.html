@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Gebremedhn Adisu | Coffee Sourcing & Export Professional</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+    background:rgba(15,23,42,0.95);
+    backdrop-filter:blur(10px);
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+}
+
+.logo{
+    font-size:1.4rem;
+    font-weight:700;
+    color:#22c55e;
+}
+
+.nav-links{
+    display:flex;
+    gap:25px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#22c55e;
+}
+
+section{
+    padding:100px 10%;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    background:
+    linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+    url('https://images.unsplash.com/photo-1447933601403-0c6688de566e?q=80&w=1600');
+    background-size:cover;
+    background-position:center;
+}
+
+.hero-content h1{
+    font-size:4rem;
+    margin-bottom:10px;
+}
+
+.hero-content h1 span{
+    color:#22c55e;
+}
+
+.hero-content h2{
+    font-size:2rem;
+    margin-bottom:20px;
+    color:#e2e8f0;
+}
+
+.hero-content p{
+    max-width:800px;
+    margin:auto;
+    line-height:1.8;
+    color:#cbd5e1;
+}
+
+.btn-container{
+    margin-top:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 30px;
+    margin:10px;
+    border-radius:8px;
+    text-decoration:none;
+    transition:.3s;
+    font-weight:600;
+}
+
+.btn-primary{
+    background:#22c55e;
+    color:white;
+}
+
+.btn-primary:hover{
+    background:#16a34a;
+}
+
+.btn-outline{
+    border:2px solid #22c55e;
+    color:#22c55e;
+}
+
+.btn-outline:hover{
+    background:#22c55e;
+    color:white;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+    font-size:2.5rem;
+    color:#22c55e;
+}
+
+.about{
+    background:#111827;
+}
+
+.about-content{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    line-height:1.8;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#22c55e;
+    margin-bottom:15px;
+}
+
+.skills-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+
+.skill{
+    background:#1e293b;
+    padding:18px;
+    text-align:center;
+    border-radius:10px;
+}
+
+.contact{
+    background:#111827;
+    text-align:center;
+}
+
+.contact p{
+    margin:10px 0;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#020617;
+}
+
+@media(max-width:768px){
+
+    .hero-content h1{
+        font-size:2.5rem;
+    }
+
+    .hero-content h2{
+        font-size:1.3rem;
+    }
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .nav-links{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<header>
+<nav>
+<div class="logo">GA</div>
+
+<div class="nav-links">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#experience">Experience</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+</header>
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<h1>Gebremedhn <span>Adisu</span></h1>
+
+<h2>Coffee Sourcing & Export Operations Professional</h2>
+
+<p>
+Passionate about coffee sourcing, export operations, sustainability compliance,
+supplier relationship management, and international trade.
+Dedicated to connecting Ethiopian coffee producers with global markets.
+</p>
+
+<div class="btn-container">
+<a href="#contact" class="btn btn-primary">Contact Me</a>
+<a href="resume.pdf" class="btn btn-outline" target="_blank">
+Download CV
+</a>
+</div>
+
+</div>
+
+</section>
+
+<section id="about" class="about">
+
+<h2 class="section-title">About Me</h2>
+
+<div class="about-content">
+
+<p>
+I am a coffee sourcing professional with experience in procurement,
+supplier relationship management, export support, and sustainability compliance.
+My long-term goal is to grow into an Export Manager role and contribute
+to the development of Ethiopia's coffee trade through operational excellence
+and strong international buyer relationships.
+</p>
+
+</div>
+
+</section>
+
+<section id="experience">
+
+<h2 class="section-title">Experience</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Coffee Sourcing Officer</h3>
+<p>
+Manage coffee procurement activities, supplier coordination,
+quality monitoring, and sourcing operations.
+</p>
+</div>
+
+<div class="card">
+<h3>Export Support</h3>
+<p>
+Assist export documentation, shipment coordination,
+sample management, and customer communication.
+</p>
+</div>
+
+<div class="card">
+<h3>Sustainability & Compliance</h3>
+<p>
+Support sustainability standards, certification requirements,
+and supplier compliance initiatives.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2 class="section-title">Skills</h2>
+
+<div class="skills-grid">
+
+<div class="skill">Coffee Sourcing</div>
+<div class="skill">Export Procedures</div>
+<div class="skill">International Trade</div>
+<div class="skill">Supply Chain Management</div>
+<div class="skill">Incoterms</div>
+<div class="skill">Buyer Communication</div>
+<div class="skill">Certification Compliance</div>
+<div class="skill">Microsoft Excel</div>
+<div class="skill">Data Analysis</div>
+<div class="skill">Contract Management</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2 class="section-title">Projects</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Supplier Performance Analysis</h3>
+<p>
+Evaluated supplier performance and developed sourcing recommendations
+to improve procurement efficiency.
+</p>
+</div>
+
+<div class="card">
+<h3>Export Documentation Improvement</h3>
+<p>
+Improved documentation workflow and reduced processing delays.
+</p>
+</div>
+
+<div class="card">
+<h3>Certification Monitoring</h3>
+<p>
+Supported sustainability certification tracking and audit preparation.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="contact">
+
+<h2 class="section-title">Contact</h2>
+
+<p>Email: your.email@example.com</p>
+<p>Phone: +251 XXX XXX XXX</p>
+<p>LinkedIn: linkedin.com/in/yourprofile</p>
+
+</section>
+
+<footer>
+<p>© 2026 Gebremedhn Adisu. All Rights Reserved.</p>
+</footer>
+
+<script>
+
+const navLinks = document.querySelectorAll('.nav-links a');
+
+navLinks.forEach(link=>{
+    link.addEventListener('click', ()=>{
+        document.querySelector('.nav-links').classList.remove('active');
+    });
+});
+
+</script>
+
+</body>
+</html>
